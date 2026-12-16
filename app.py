@@ -6,7 +6,7 @@ from google import genai
 from google.genai import types
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 app = FastAPI()
 
 MASTERMIND = """You are Mastermind, planning lead of an event team.
