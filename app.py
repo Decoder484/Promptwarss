@@ -118,7 +118,7 @@ def plan(ev: Event):
 
 @app.get("/", response_class=HTMLResponse)
 def home():
-    return Page 
+    return PAGE
 
 PAGE = """<!doctype html><html><head><meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
